@@ -1,50 +1,83 @@
-# Python Calculator
+# 🧮 Python Calculator
 
-A simple command-line calculator built in Python. This is my first Python project, made to practice the basics: user input, conditionals, and arithmetic operators.
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+![Type](https://img.shields.io/badge/Type-Command--Line-black)
+![Status](https://img.shields.io/badge/Status-Beginner%20Project-brightgreen)
 
-## Features
+A simple command-line calculator built in Python. This is my first Python project, made to practice user input, conditionals, and arithmetic operators.
 
-- Takes two whole numbers (integers) and an operator from the user
-- Supports `+`, `-`, `*`, `/`, `%`, and `**` (power)
-- Shows a message instead of crashing when dividing by zero
-- Shows "Invalid operator" for unsupported operators
+## 📸 Screenshot
 
-## Tech Used
+![Calculator demo](assets/demo.png)
 
-- Python 3
+## ✨ Features
 
-## How to Run
+- ➕ Addition, ➖ subtraction, ✖️ multiplication, ➗ division
+- 🔢 Modulus (`%`) and power (`**`)
+- 🛡️ Division by zero shows a message instead of crashing
+- ⚠️ Unsupported operators show "Invalid operator"
 
-1. Make sure Python 3 is installed:
-   python --version
-2. Clone the repository:
-   git clone https://github.com/aqsaishtiaq19/calculator.py.git
-3. Go into the project folder and run the program:
-   python calculator.py
+## 🔄 How It Works
 
-## Example
+```mermaid
+flowchart TD
+    A([Start]) --> B[Enter first value]
+    B --> C[Enter second value]
+    C --> D[Enter operator]
+    D --> E{Which operator?}
+    E -->|+ - * % **| F[Calculate and print result]
+    E -->|/| G{Second value is 0?}
+    G -->|No| F
+    G -->|Yes| H[Print: Cannot divide by zero!]
+    E -->|Anything else| I[Print: Invalid operator]
+    F --> J([End])
+    H --> J
+    I --> J
+```
 
+## 🛠️ Tech Used
+
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
+
+## 🚀 How to Run
+
+```bash
+# 1. Check Python is installed
+python --version
+
+# 2. Clone the repository
+git clone https://github.com/aqsaishtiaq19/calculator.py.git
+
+# 3. Go into the folder and run
+cd calculator.py
+python calculator.py
+```
+
+## 💻 Example
+
+```
 Enter your first value: 10
 Enter your second value: 5
 Enter your operator (+, -, /, %, **, *): *
 50
+```
 
-## Known Limitations
+## ⚠️ Known Limitations
 
-- Accepts integers only (decimals like 2.5 are not supported)
-- Runs one calculation and then exits
-- Entering non-numeric input will cause an error
+- Integers only (decimals like 2.5 are not supported)
+- Runs one calculation, then exits
+- Non-numeric input causes an error
 - Modulus (`%`) with zero is not handled
 
-## Future Improvements
+## 🔮 Future Improvements
 
-- Support decimal numbers
-- Add input validation with `try/except`
-- Let the user run multiple calculations in a loop
-- Handle modulus by zero
-- Add a graphical or web interface
+- [ ] Support decimal numbers
+- [ ] Add input validation with `try/except`
+- [ ] Loop so the user can run multiple calculations
+- [ ] Handle modulus by zero
+- [ ] Add a graphical or web interface
 
-## Author
+## 👩‍💻 Author
 
-Aqsa Ishtiaq
-GitHub: [aqsaishtiaq19](https://github.com/aqsaishtiaq19)
+**Aqsa Ishtiaq**
+[![GitHub](https://img.shields.io/badge/GitHub-aqsaishtiaq19-181717?logo=github)](https://github.com/aqsaishtiaq19)
